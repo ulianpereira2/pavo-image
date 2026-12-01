@@ -8,8 +8,8 @@ compatibility: Requer Node.js 18+, o pacote npm `playwright` e Microsoft Edge. G
 # Pavo AI — imagem e vídeo
 
 **Regra padrão:** gerar sempre no **modo oculto** (headless, sem janela). Só use
-`--visivel` para depurar ou para refazer login. Ao terminar, mostre o resultado com
-`tools.browser.tabs.open({ path })`.
+`--visivel` para depurar ou para refazer login. Ao terminar, mostre o resultado ao
+usuário (veja "Mostrar o resultado ao usuário").
 
 Automatiza a geração e a edição de imagens e vídeos no **Pavo AI** usando o Edge real do usuário
 (perfil dedicado com login Google salvo) conectado por CDP. O script abre o
